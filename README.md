@@ -1,5 +1,7 @@
 # Arus Rempah — A Spice-Route Roguelike Deckbuilder
 
+![badge](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
+
 Sail the sunset strait of a fantasy spice archipelago, build a deck of kris
 strikes, monsoon waves and volcano hearts, and topple the **Raja Rempah** on
 his throne of cloves. Every island is a choice; every card is cargo you chose
